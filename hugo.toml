@@ -1,0 +1,24 @@
+baseURL = 'https://aesrc67.github.io/'
+languageCode = 'en-us'
+title = 'Ahmet Eren Sarac'
+theme = 'hextra'
+
+[[menu.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 1
+
+[[menu.main]]
+name = "Research"
+pageRef = "/research"
+weight = 2
+
+[[menu.main]]
+name = "Projects"
+pageRef = "/projects"
+weight = 3
+
+[[menu.main]]
+name = "About"
+pageRef = "/about"
+weight = 4
